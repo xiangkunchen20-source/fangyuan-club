@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>方圆电竞价格表</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <span class="top-title">方圆电竞价格表</span>
+        <button class="play-button" aria-label="播放" type="button"></button>
+      </header>
+
+      <section class="page-card">
+        <div class="banner image-banner">
+          <img src="assets/banner.jpg" alt="方圆电竞俱乐部" />
+        </div>
+
+        <div class="avatar-row">
+          <img class="avatar logo-avatar" src="assets/logo.jpg" alt="方圆电竞图标" />
+          <div>
+            <h2>方圆电竞价格表</h2>
+            <p>点击下方入口查看对应服务内容</p>
+          </div>
+        </div>
+
+        <section class="entry-panel" aria-label="服务入口">
+          <div class="entry-grid">
+            <button class="entry-card delta" data-page="delta" type="button">
+              <span class="entry-mark">△</span>
+              <strong>三角洲行动</strong>
+            </button>
+            <button class="entry-card lounge" data-page="lounge" type="button">
+              <span class="entry-mark">○</span>
+              <strong>休闲区</strong>
+            </button>
+            <button class="entry-card activity" data-page="activity" type="button">
+              <span class="entry-mark">✦</span>
+              <strong>店内活动</strong>
+            </button>
+          </div>
+        </section>
+
+        <section class="notice">
+          <h3>方圆电竞下单须知</h3>
+          <ul class="notice-list">
+            <li>如果您是未成年用户或其他不具有完全民事行为能力的用户，需获得监护人的同意或陪同方可在店内消费。</li>
+            <li>方圆电竞永远以优质的服务为第一追求，有任何不满意都可以联系售后!</li>
+            <li>陪陪到位后20分钟内免费换人，订单超过20分钟不足45分钟按半小时收费，超过45分钟不足一小时按一小时收费。</li>
+            <li>每一个字科都有相对应的技术要求和推荐地图等级，若跨等级点单则不支持技术投诉。</li>
+            <li>所有陪陪均会录音录像，点单默认同意此行为，录音录像保存3天，故有不满意一定在3天内进行投诉!</li>
+            <li>订单尚未结束之前您选择续单的，则默认当前订单无售后问题!时长超过1小时的订单，只接受提异议时及此前一小时的售后!</li>
+            <li>重点注意!骗子横行!任何绕开官方交易二维码的都有极大风险，付款认准方圆电竞官方交易二维码。</li>
+          </ul>
+        </section>
+
+        <section class="notice benefits">
+          <h3>老板权益</h3>
+          <ul class="notice-list">
+            <li>打手双倒老板兜底击杀并成功撤离为炸单，本局白送。</li>
+            <li>打手未补卡/未对卡补200万保底(护航和双陪包核心红金卡和过点卡，单陪包过点卡)。</li>
+            <li>打手未带40格以上包/左轮/理包加300万保底。</li>
+            <li>连炸3局不主动提换人罚款20补老板后台余额(趣味单除外)。</li>
+            <li>进队无自我介绍罚款20补老板后台余额。</li>
+            <li>炸单一局+60W保底(监狱+80W)。</li>
+            <li>带出低于100万，不计入保底，免费送给老板，带出高于100W则不加保底，带出高于200W减60W保底(保险内也算带出)。</li>
+            <li>老板无论以任何手段(包括但不限于游戏中交流，或抖音直播私信)加到打手的联系方式老板举报奖励300r。</li>
+            <li>出现恶意卡保底行为或者服务态度恶劣等及时录屏取得证据联系售后处理。</li>
+            <li>所有单子打结单默认本单没有问题，投诉售后请在单子结束的24小时以内，超过追诉期无法核实处理。</li>
+            <li>严禁卡保底，必须比订单所规定的保底至少多80W才不算卡保底。</li>
+            <li>正字科以上字科及护航单起装强制要求五套及以上，如起四级听力头需征得板板同意，否则罚款20到老板余额。</li>
+            <li>若因三角洲机制问题导致老板账号被封及追缴，该问题补偿方案如下。</li>
+            <li>若陪玩查挂后确定是开挂，则扣除陪玩押金及本周工资赔偿给老板订单钱全额退回，封号一天按50补偿且用代肝跑刀方式补所有追缴。</li>
+            <li>若陪玩查挂后是由于三角洲机制问题导致，只要是数据异常(陪玩实力太强或历史战绩被判断为护航都会被封禁但并不代表陪玩是挂)因此会正常结算订单，尽管如此老板封号天还是按50补偿且用代肝跑刀方式补所有追缴。</li>
+          </ul>
+        </section>
+      </section>
+    </main>
+
+    <div class="modal" id="detailModal" aria-hidden="true">
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-head">
+          <h2 id="modalTitle">三角洲行动</h2>
+          <button class="close-button" id="closeModal" type="button" aria-label="关闭">×</button>
+        </div>
+        <div class="modal-body">
+          <div class="tabs" id="detailTabs" aria-label="价格分类"></div>
+          <article class="long-poster" id="posterContent"></article>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
